@@ -1,0 +1,193 @@
+fecha,categoria,unidades
+2022-01-01,Abarrotes,512
+2022-02-01,Abarrotes,497
+2022-03-01,Abarrotes,605
+2022-04-01,Abarrotes,627
+2022-05-01,Abarrotes,491
+2022-06-01,Abarrotes,494
+2022-07-01,Abarrotes,517
+2022-08-01,Abarrotes,464
+2022-09-01,Abarrotes,448
+2022-10-01,Abarrotes,411
+2022-11-01,Abarrotes,485
+2022-12-01,Abarrotes,642
+2023-01-01,Abarrotes,527
+2023-02-01,Abarrotes,619
+2023-03-01,Abarrotes,619
+2023-04-01,Abarrotes,569
+2023-05-01,Abarrotes,619
+2023-06-01,Abarrotes,532
+2023-07-01,Abarrotes,575
+2023-08-01,Abarrotes,496
+2023-09-01,Abarrotes,463
+2023-10-01,Abarrotes,436
+2023-11-01,Abarrotes,522
+2023-12-01,Abarrotes,624
+2024-01-01,Abarrotes,530
+2024-02-01,Abarrotes,575
+2024-03-01,Abarrotes,651
+2024-04-01,Abarrotes,656
+2024-05-01,Abarrotes,649
+2024-06-01,Abarrotes,621
+2024-07-01,Abarrotes,665
+2024-08-01,Abarrotes,503
+2024-09-01,Abarrotes,471
+2024-10-01,Abarrotes,451
+2024-11-01,Abarrotes,519
+2024-12-01,Abarrotes,721
+2025-01-01,Abarrotes,567
+2025-02-01,Abarrotes,577
+2025-03-01,Abarrotes,609
+2025-04-01,Abarrotes,700
+2025-05-01,Abarrotes,695
+2025-06-01,Abarrotes,653
+2025-07-01,Abarrotes,554
+2025-08-01,Abarrotes,552
+2025-09-01,Abarrotes,516
+2025-10-01,Abarrotes,510
+2025-11-01,Abarrotes,552
+2025-12-01,Abarrotes,699
+2022-01-01,Bebidas,370
+2022-02-01,Bebidas,380
+2022-03-01,Bebidas,408
+2022-04-01,Bebidas,428
+2022-05-01,Bebidas,358
+2022-06-01,Bebidas,374
+2022-07-01,Bebidas,345
+2022-08-01,Bebidas,316
+2022-09-01,Bebidas,307
+2022-10-01,Bebidas,347
+2022-11-01,Bebidas,296
+2022-12-01,Bebidas,457
+2023-01-01,Bebidas,321
+2023-02-01,Bebidas,385
+2023-03-01,Bebidas,423
+2023-04-01,Bebidas,447
+2023-05-01,Bebidas,445
+2023-06-01,Bebidas,428
+2023-07-01,Bebidas,365
+2023-08-01,Bebidas,336
+2023-09-01,Bebidas,352
+2023-10-01,Bebidas,318
+2023-11-01,Bebidas,299
+2023-12-01,Bebidas,404
+2024-01-01,Bebidas,356
+2024-02-01,Bebidas,431
+2024-03-01,Bebidas,442
+2024-04-01,Bebidas,471
+2024-05-01,Bebidas,425
+2024-06-01,Bebidas,425
+2024-07-01,Bebidas,412
+2024-08-01,Bebidas,355
+2024-09-01,Bebidas,356
+2024-10-01,Bebidas,319
+2024-11-01,Bebidas,336
+2024-12-01,Bebidas,447
+2025-01-01,Bebidas,364
+2025-02-01,Bebidas,449
+2025-03-01,Bebidas,439
+2025-04-01,Bebidas,466
+2025-05-01,Bebidas,477
+2025-06-01,Bebidas,454
+2025-07-01,Bebidas,431
+2025-08-01,Bebidas,376
+2025-09-01,Bebidas,346
+2025-10-01,Bebidas,349
+2025-11-01,Bebidas,315
+2025-12-01,Bebidas,428
+2022-01-01,Limpieza,252
+2022-02-01,Limpieza,279
+2022-03-01,Limpieza,329
+2022-04-01,Limpieza,303
+2022-05-01,Limpieza,312
+2022-06-01,Limpieza,341
+2022-07-01,Limpieza,279
+2022-08-01,Limpieza,282
+2022-09-01,Limpieza,233
+2022-10-01,Limpieza,243
+2022-11-01,Limpieza,235
+2022-12-01,Limpieza,329
+2023-01-01,Limpieza,314
+2023-02-01,Limpieza,276
+2023-03-01,Limpieza,346
+2023-04-01,Limpieza,348
+2023-05-01,Limpieza,321
+2023-06-01,Limpieza,286
+2023-07-01,Limpieza,302
+2023-08-01,Limpieza,267
+2023-09-01,Limpieza,268
+2023-10-01,Limpieza,258
+2023-11-01,Limpieza,301
+2023-12-01,Limpieza,347
+2024-01-01,Limpieza,283
+2024-02-01,Limpieza,336
+2024-03-01,Limpieza,355
+2024-04-01,Limpieza,398
+2024-05-01,Limpieza,376
+2024-06-01,Limpieza,346
+2024-07-01,Limpieza,353
+2024-08-01,Limpieza,265
+2024-09-01,Limpieza,261
+2024-10-01,Limpieza,250
+2024-11-01,Limpieza,268
+2024-12-01,Limpieza,331
+2025-01-01,Limpieza,337
+2025-02-01,Limpieza,339
+2025-03-01,Limpieza,324
+2025-04-01,Limpieza,343
+2025-05-01,Limpieza,376
+2025-06-01,Limpieza,375
+2025-07-01,Limpieza,384
+2025-08-01,Limpieza,383
+2025-09-01,Limpieza,296
+2025-10-01,Limpieza,259
+2025-11-01,Limpieza,243
+2025-12-01,Limpieza,393
+2022-01-01,Cuidado Personal,206
+2022-02-01,Cuidado Personal,230
+2022-03-01,Cuidado Personal,239
+2022-04-01,Cuidado Personal,253
+2022-05-01,Cuidado Personal,275
+2022-06-01,Cuidado Personal,244
+2022-07-01,Cuidado Personal,222
+2022-08-01,Cuidado Personal,193
+2022-09-01,Cuidado Personal,173
+2022-10-01,Cuidado Personal,186
+2022-11-01,Cuidado Personal,198
+2022-12-01,Cuidado Personal,306
+2023-01-01,Cuidado Personal,233
+2023-02-01,Cuidado Personal,269
+2023-03-01,Cuidado Personal,252
+2023-04-01,Cuidado Personal,244
+2023-05-01,Cuidado Personal,245
+2023-06-01,Cuidado Personal,238
+2023-07-01,Cuidado Personal,280
+2023-08-01,Cuidado Personal,205
+2023-09-01,Cuidado Personal,221
+2023-10-01,Cuidado Personal,189
+2023-11-01,Cuidado Personal,224
+2023-12-01,Cuidado Personal,286
+2024-01-01,Cuidado Personal,238
+2024-02-01,Cuidado Personal,259
+2024-03-01,Cuidado Personal,260
+2024-04-01,Cuidado Personal,291
+2024-05-01,Cuidado Personal,267
+2024-06-01,Cuidado Personal,239
+2024-07-01,Cuidado Personal,222
+2024-08-01,Cuidado Personal,232
+2024-09-01,Cuidado Personal,245
+2024-10-01,Cuidado Personal,214
+2024-11-01,Cuidado Personal,215
+2024-12-01,Cuidado Personal,297
+2025-01-01,Cuidado Personal,279
+2025-02-01,Cuidado Personal,276
+2025-03-01,Cuidado Personal,277
+2025-04-01,Cuidado Personal,320
+2025-05-01,Cuidado Personal,298
+2025-06-01,Cuidado Personal,311
+2025-07-01,Cuidado Personal,261
+2025-08-01,Cuidado Personal,216
+2025-09-01,Cuidado Personal,202
+2025-10-01,Cuidado Personal,252
+2025-11-01,Cuidado Personal,260
+2025-12-01,Cuidado Personal,298

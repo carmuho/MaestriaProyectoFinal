@@ -1,0 +1,13 @@
+categoria,mes,unidades_pronosticadas,modelo
+Abarrotes,2026-01-01,635.1,random_forest
+Abarrotes,2026-02-01,632.06,random_forest
+Abarrotes,2026-03-01,641.87,random_forest
+Bebidas,2026-01-01,406.55,random_forest
+Bebidas,2026-02-01,433.21,random_forest
+Bebidas,2026-03-01,447.54,random_forest
+Cuidado Personal,2026-01-01,283.29,ridge
+Cuidado Personal,2026-02-01,292.0,ridge
+Cuidado Personal,2026-03-01,292.93,ridge
+Limpieza,2026-01-01,355.69,random_forest
+Limpieza,2026-02-01,350.59,random_forest
+Limpieza,2026-03-01,356.22,random_forest

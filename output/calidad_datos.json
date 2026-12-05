@@ -1,0 +1,13 @@
+{
+  "filas": 192,
+  "duplicados": 0,
+  "faltantes": {
+    "fecha": 0,
+    "categoria": 0,
+    "unidades": 0
+  },
+  "fechas_invalidas": 0,
+  "unidades_negativas": 0,
+  "unidades_no_numericas_o_faltantes": 0,
+  "unidades_infinitas": 0
+}
